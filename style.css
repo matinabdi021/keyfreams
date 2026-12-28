@@ -1,0 +1,88 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    margin: auto;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: chartreuse;
+    direction: rtl;
+}
+.ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+    padding: 10px;
+}
+main{
+    display:flex;
+    width:100vw;
+    height:530px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:column;
+    border: 1px solid;
+
+}
+.container{
+    width: 90%;
+    height: 200px;
+    border: 5px solid rgb(29, 29, 29);
+    border-radius: 10px;
+    overflow-y: hidden;
+    overflow-x: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:row;
+    gap: 10px;
+    
+   
+}
+.img{
+    animation: slide 10s linear infinite alternate   ; position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:row;
+    border: 1px solid red;
+    width: 100%;
+}
+footer{
+    background-color: chartreuse;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap:100px;
+    padding: 20px;
+}
+
+.ulfoot , .ulfoot1{
+display: flex;
+flex-direction: column;
+list-style: none;
+direction: rtl;
+}
+
+@keyframes slide {
+    0% ,10%{
+    
+        transform: translateX(0);
+    }
+  
+   
+
+    100% ,90%{
+        
+         transform: translateX(1000px);
+    }
+}
