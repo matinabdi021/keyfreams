@@ -24,7 +24,7 @@ header{
 }
 main{
     display:flex;
-    width:100vw;
+    width:100%;
     height:530px;
     display:flex;
     justify-content: center;
@@ -41,21 +41,24 @@ main{
     overflow-y: hidden;
     overflow-x: hidden;
     display: flex;
-    justify-content: center;
+    
     align-items: center;
-    flex-direction:row;
     gap: 10px;
     
    
 }
 .img{
-    animation: slide 10s linear infinite alternate   ; position: relative;
+    animation: slide 10s linear infinite  alternate-reverse    ; position: relative;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction:row;
     border: 1px solid red;
     width: 100%;
+    margin: 0;
+}
+img{
+    width: 330px;
 }
 footer{
     background-color: chartreuse;
@@ -76,13 +79,13 @@ direction: rtl;
 @keyframes slide {
     0% ,10%{
     
-        transform: translateX(0);
+        transform: translateX(-1000px);
     }
   
    
 
     100% ,90%{
         
-         transform: translateX(1000px);
+         transform: translateX(1500px);
     }
 }
